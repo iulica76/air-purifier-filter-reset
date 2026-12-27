@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A reset arrow wrapped around three lines of flowing air. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:pathData="M37.0,37.0 A24,24 0 1 1 30.0,54.0"
+        android:strokeWidth="5"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M31.0,30.0 L31.0,45.0 L46.0,45.0 Z" />
+    <path
+        android:pathData="M45,49 q4.5,-4 9,0 t9,0 M45,56 q4.5,-4 9,0 t9,0 M45,63 q4.5,-4 9,0 t9,0"
+        android:strokeWidth="3.2"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round" />
+</vector>

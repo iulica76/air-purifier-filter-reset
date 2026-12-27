@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Filter Reset</string>
+
+    <!-- Main button -->
+    <string name="button_reset">Reset filter</string>
+    <string name="button_cancel">Cancel</string>
+    <string name="button_working">Working…</string>
+    <string name="button_done">Done</string>
+    <string name="button_again">Reset again</string>
+    <string name="button_failed">Failed</string>
+    <string name="button_retry">Try again</string>
+
+    <!-- Status shown under the button -->
+    <string name="status_idle">Place phone on the filter</string>
+    <string name="hint_idle">The button lights up when contact is good</string>
+    <string name="status_ready">Ready to reset</string>
+    <string name="hint_ready">Hold the phone still and press the button</string>
+    <string name="status_waiting">Waiting for filter</string>
+    <string name="hint_waiting">Hold your phone against the filter tag</string>
+    <string name="status_working">Resetting filter</string>
+    <string name="hint_working">Hold the phone still</string>
+    <string name="status_success">Filter reset</string>
+    <string name="hint_success">Your filter now reads as new</string>
+    <string name="status_error">Reset failed</string>
+    <string name="hint_error">See the activity log for details</string>
+
+    <!-- NFC availability -->
+    <string name="nfc_off">NFC is turned off</string>
+    <string name="nfc_off_hint">Turn it on to reset a filter</string>
+    <string name="nfc_missing">NFC is not available</string>
+    <string name="nfc_missing_hint">This phone cannot reset filters</string>
+    <string name="nfc_settings">Open NFC settings</string>
+
+    <!-- Activity log -->
+    <string name="log_title">Activity</string>
+    <string name="log_empty">Nothing here yet. Each step will show up as it happens.</string>
+    <string name="log_waiting">Waiting for filter…</string>
+    <string name="log_cancelled">Cancelled</string>
+    <string name="log_detected">Filter detected</string>
+    <string name="log_checking">Checking connection, hold still…</string>
+    <string name="log_granted">Access granted</string>
+    <string name="log_usage">Used so far: %1$s hours (~%2$s days)</string>
+    <string name="log_already_zero">Counter is already at zero, nothing to change</string>
+    <string name="log_resetting">Resetting counter…</string>
+    <string name="log_verified">Verified: counter is at zero</string>
+    <string name="log_done">Done! Your filter now reads as new</string>
+    <string name="log_lost_retry">Connection lost. Hold the phone still against the tag.</string>
+    <string name="log_lost">Connection lost. Hold the phone still and try again.</string>
+    <string name="log_no_response">No response from the filter. Hold the phone still and try again.</string>
+    <string name="log_no_response_again">Still no response. Check that this is a supported filter before trying again.</string>
+    <string name="log_denied">Access denied. This tag may not be a supported filter.</string>
+    <string name="log_unsupported">This is not a supported filter tag</string>
+    <string name="log_not_reset">The filter did not accept the reset. Please try again.</string>
+</resources>
